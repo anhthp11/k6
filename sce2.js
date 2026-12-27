@@ -5,7 +5,7 @@ import exec from 'k6/execution';
 import { Counter } from 'k6/metrics';
 
 const BASE_URL = 'https://quickpizza.grafana.com';
-const PASSWORD = 'TestPassword123!';
+const PASSWORD = 'Password123!';
 
 // Predefined login accounts
 const LOGIN_USERS = new SharedArray('login users', function () {
@@ -63,7 +63,7 @@ export const options = {
     },
 };
 /*
-//Setup: Register 10 users
+//Setup: Register 10 users to login
 export function setup() {
     const registeredUsers = [];
 
@@ -126,7 +126,7 @@ export function registerUser() {
     const iteration = exec.scenario.iterationInTest;
 
     const username =
-        `k6_${Date.now()}_${iteration}@example.com`;
+        `AnhTHP_${iteration}`;
 
     const response = http.post(
         `${BASE_URL}/api/users`,
